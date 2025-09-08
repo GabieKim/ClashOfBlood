@@ -16,3 +16,6 @@ Saved
 
 # Rider
 Plugins/Developer/RiderLink/
+
+# Ignore all Unreal assets (Content folder)
+Content/*
